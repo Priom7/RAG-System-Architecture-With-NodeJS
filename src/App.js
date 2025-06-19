@@ -48,13 +48,13 @@ const App = () => {
 
   return (
     <div className="text-center">
-      <h1>🧠 Retrieval-Augmented Generation (RAG) System Architecture</h1>
+      <h1>🧠 Retrieval-Augmented Generation (RAG) System Architecture (Single AI Agent)</h1>
       <small>
         Flowchart illustrating the system architecture and data flow
       </small>
       <br />
       <small>
-        Developed by <a href="https://github.com/Priom7">Md Sharif Alam</a>
+        Developed by <a href="https://github.com/Priom7">Md Sharif Alam (Feb 2025)</a>
       </small>
       <div className="row">
         <div className="legend col-md-3"></div>
